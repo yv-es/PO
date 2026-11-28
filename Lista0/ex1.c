@@ -1,5 +1,4 @@
 //procurando menor, maior e altura da arvore
-
 #include <stdio.h>
 #include <string.h>
 #include <stdlib.h>
